@@ -5,4 +5,12 @@
 - 阅读：<https://laiyewfai.github.io/zhuangzi-survival/>
 - 同系列：[道德经人生年历](https://laiyewfai.github.io/tao-de-jing-almanac/)
 
-单文件静态页面，无构建步骤，无外部依赖。改动 `index.html` 后推送到 `main`，Pages 自动发布。
+## 结构
+
+- `index.html`：单页，内联 CSS 与 JS，无构建步骤。
+- `assets/`：配图，均为公有领域古画，取自 Wikimedia Commons。
+  - 黄公望《富春山居图》局部（元）
+  - 钱选《早秋图》局部（元）
+  - 范宽《溪山行旅图》（北宋）
+
+改动后推送到 `main`，GitHub Pages 自动发布。
