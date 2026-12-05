@@ -113,7 +113,9 @@ h1{
   transform:translate(-50%,-50%) rotate(45deg);
 }
 .intro{max-width:33rem;margin:1.5rem auto 0;color:var(--soft);font-size:.98rem;line-height:1.95;letter-spacing:.02em}
-.intro p{margin:.5rem 0}
+.intro p{margin:.5rem 0;text-wrap:balance}
+.br-desk{display:inline}
+.br-mob{display:none}
 .hero{margin:2.6rem auto 0}
 .scroll{
   padding:.55rem;
@@ -316,6 +318,8 @@ footer p{margin:.5rem 0;font-size:.75rem;letter-spacing:.14em;color:var(--faint)
   .plate--hang{width:min(13rem,70%);margin:1.8rem auto .2rem}
   .dots{grid-template-columns:repeat(40,1fr);gap:4px 3px}
   .cols{grid-template-columns:1fr}
+  .br-desk{display:none}
+  .br-mob{display:inline}
   .closing{padding-top:2.4rem}
 }
 @media(prefers-reduced-motion:reduce){
@@ -335,7 +339,7 @@ footer p{margin:.5rem 0;font-size:.75rem;letter-spacing:.14em;color:var(--faint)
 <div class="intro">
 <p class="lzh">从庄子的逍遥智慧，到现代博弈论的生存哲学。</p>
 <p class="len">From the philosophical freedom of Zhuangzi to the strategic wisdom of repeated games.</p>
-<p class="lzh">真正的问题，不只是如何赢，而是哪些游戏值得玩，如何保留继续选择的自由。</p>
+<p class="lzh">真正的问题，不只是如何赢，<br class="br-mob">而是哪些游戏值得玩，<br class="br-mob"><br class="br-desk">如何保留继续选择的自由。</p>
 <p class="len">The question is not merely how to win, but which games are worth playing and how to preserve the freedom to choose.</p>
 </div>
 <figure class="hero">
