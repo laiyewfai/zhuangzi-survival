@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>井口之外 · 庄子四句读</title>
+<meta name="description" content="井蛙、夏虫、至人无己、独与天地精神往来。四句庄子，讲限制、解除限制，以及解除之后怎么待人。">
+<meta property="og:title" content="井口之外 · 庄子四句读">
+<meta property="og:description" content="四句庄子，讲限制、解除限制，以及解除之后怎么待人。">
+<meta property="og:type" content="article">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23f7f4ec'/><text y='72' x='50' text-anchor='middle' font-size='64' font-family='serif' fill='%239c3b2e'>井</text></svg>">
+<style>
+  :root {
+    --paper: #f7f4ec;
+    --paper-deep: #efe9db;
+    --ink: #1c1b18;
+    --ink-soft: #4a4740;
+    --ink-faint: #8a857a;
+    --seal: #9c3b2e;
+    --rule: #d8d1c0;
+    --serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.95;
+    letter-spacing: .01em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* paper grain, very light */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: .35;
+    background-image:
+      radial-gradient(circle at 20% 10%, rgba(156,59,46,.04), transparent 45%),
+      radial-gradient(circle at 85% 70%, rgba(28,27,24,.05), transparent 50%);
+  }
+
+  .wrap {
+    position: relative;
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 6rem;
+  }
+
+  /* ---------- masthead ---------- */
+  header { margin-bottom: 4.5rem; }
+
+  .eyebrow {
+    font-size: .78rem;
+    letter-spacing: .32em;
+    color: var(--seal);
+    margin: 0 0 1.4rem;
+  }
+
+  h1 {
+    font-size: clamp(2.6rem, 8vw, 4.2rem);
+    line-height: 1.15;
+    font-weight: 600;
+    letter-spacing: .08em;
+    margin: 0 0 1.1rem;
+  }
+
+  .standfirst {
+    font-size: 1.02rem;
+    color: var(--ink-soft);
+    margin: 0;
+    max-width: 30rem;
+  }
+
+  .masthead-rule {
+    margin-top: 2.4rem;
+    height: 1px;
+    background: linear-gradient(to right, var(--ink) 0 3.5rem, var(--rule) 3.5rem 100%);
+    border: 0;
+  }
+
+  /* ---------- sections ---------- */
+  section { margin: 0 0 4rem; }
+
+  .num {
+    display: block;
+    font-size: .8rem;
+    letter-spacing: .3em;
+    color: var(--seal);
+    margin-bottom: .55rem;
+  }
+
+  h2 {
+    font-size: 1.42rem;
+    font-weight: 600;
+    letter-spacing: .06em;
+    margin: 0 0 1.6rem;
+    padding-bottom: .9rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  h2 .src {
+    font-size: .78rem;
+    font-weight: 400;
+    letter-spacing: .18em;
+    color: var(--ink-faint);
+    margin-left: .8rem;
+    white-space: nowrap;
+  }
+
+  p { margin: 0 0 1.25rem; }
+
+  blockquote {
+    margin: 0 0 1.9rem;
+    padding: .3rem 0 .3rem 1.5rem;
+    border-left: 2px solid var(--seal);
+    font-size: 1.28rem;
+    line-height: 2.05;
+    letter-spacing: .05em;
+    color: var(--ink);
+  }
+
+  blockquote p { margin: 0; }
+
+  blockquote .cite {
+    display: block;
+    margin-top: .7rem;
+    font-size: .76rem;
+    letter-spacing: .2em;
+    color: var(--ink-faint);
+  }
+
+  /* term list */
+  dl { margin: 0 0 1.6rem; }
+
+  dt {
+    font-weight: 600;
+    letter-spacing: .1em;
+    margin-top: 1.1rem;
+  }
+
+  dt:first-child { margin-top: 0; }
+
+  dd {
+    margin: .15rem 0 0;
+    padding-left: 1.2rem;
+    color: var(--ink-soft);
+    border-left: 1px solid var(--rule);
+  }
+
+  .note {
+    font-size: .95rem;
+    color: var(--ink-soft);
+    background: var(--paper-deep);
+    padding: 1.2rem 1.4rem;
+    margin: 1.8rem 0 0;
+  }
+
+  .note strong { color: var(--ink); font-weight: 600; }
+
+  em { font-style: normal; border-bottom: 1px solid var(--seal); padding-bottom: 1px; }
+
+  /* closing */
+  .closing {
+    margin-top: 1rem;
+    padding-top: 2.6rem;
+    border-top: 1px solid var(--ink);
+  }
+
+  .closing p:last-of-type {
+    font-size: 1.16rem;
+    line-height: 2.15;
+    letter-spacing: .03em;
+  }
+
+  .closing .punch {
+    margin-top: 2.2rem;
+    font-size: 1.06rem;
+    color: var(--seal);
+    letter-spacing: .16em;
+  }
+
+  /* footer */
+  footer {
+    margin-top: 5rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--rule);
+    font-size: .82rem;
+    line-height: 1.9;
+    letter-spacing: .06em;
+    color: var(--ink-faint);
+  }
+
+  footer a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
+  footer a:hover { color: var(--seal); border-color: var(--seal); }
+
+  @media (max-width: 600px) {
+    .wrap { padding: 3.4rem 1.25rem 4rem; }
+    header { margin-bottom: 3.2rem; }
+    section { margin-bottom: 3.2rem; }
+    blockquote { font-size: 1.14rem; padding-left: 1.1rem; }
+    h2 .src { display: block; margin: .4rem 0 0; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    body::before { display: none; }
+    .wrap { padding: 0; max-width: none; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    section, header {
+      animation: rise .7s ease-out both;
+    }
+    section:nth-of-type(2) { animation-delay: .05s; }
+    section:nth-of-type(3) { animation-delay: .1s; }
+    section:nth-of-type(4) { animation-delay: .15s; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">庄子 · 四句</p>
+    <h1>井口之外</h1>
+    <p class="standfirst">四句话出自三篇。前两句讲限制，第三句讲解除限制，第四句讲解除之后怎么待人。</p>
+    <hr class="masthead-rule">
+  </header>
+
+  <section>
+    <span class="num">一</span>
+    <h2>井蛙与夏虫<span class="src">《秋水》</span></h2>
+
+    <blockquote>
+      <p>井蛙不可以语于海者，拘于虚也；<br>夏虫不可以语于冰者，笃于时也。</p>
+      <span class="cite">庄子 · 秋水</span>
+    </blockquote>
+
+    <dl>
+      <dt>虚</dt>
+      <dd>所处之地。空间把人框住。</dd>
+      <dt>时</dt>
+      <dd>所生之季。时间把人框住。</dd>
+    </dl>
+
+    <p>原文紧接着还有一句：<em>曲士不可以语于道者，束于教也。</em>教，就是所学的那一套。</p>
+
+    <p>三句是排比，一句比一句重。空间和季节是天给的，人没办法。教化是人自己造出来的，却最难察觉。</p>
+
+    <p>庄子真正想说的是：限制你的往往不是你的笨，而是你的位置。</p>
+
+    <p class="note">注意“不可以语”的读法。不是对方听不懂所以不配听，而是说了也没用。这句话的重点是<strong>认清尺度从哪来</strong>，不是判人高下。</p>
+  </section>
+
+  <section>
+    <span class="num">二</span>
+    <h2>至人无己<span class="src">《逍遥游》</span></h2>
+
+    <blockquote>
+      <p>至人无己，神人无功，圣人无名。</p>
+      <span class="cite">庄子 · 逍遥游</span>
+    </blockquote>
+
+    <p>三个“无”都是减法。</p>
+
+    <dl>
+      <dt>无己</dt>
+      <dd>不把自己当成衡量万物的标准。</dd>
+      <dt>无功</dt>
+      <dd>不把做成的事当成自己的归宿。</dd>
+      <dt>无名</dt>
+      <dd>不靠别人的称呼活着。</dd>
+    </dl>
+
+    <p>这三句是同一境界的三个层次，不是三种人。</p>
+
+    <p>去“名”最容易，去“功”次之，去“己”最难。前两个还算身外之物。最后一个要拆的，是那个一直在评判的自己。</p>
+  </section>
+
+  <section>
+    <span class="num">三</span>
+    <h2>独与天地精神往来<span class="src">《天下》</span></h2>
+
+    <blockquote>
+      <p>独与天地精神往来，而不敖倪于万物。</p>
+      <span class="cite">庄子 · 天下</span>
+    </blockquote>
+
+    <p>这句常被读成孤高的宣言。其实重心在后半句。</p>
+
+    <dl>
+      <dt>独</dt>
+      <dd>精神上不依赖人群，也能站住。</dd>
+      <dt>不敖倪</dt>
+      <dd>不俯视万物。</dd>
+    </dl>
+
+    <p>原句后面还有：<em>不谴是非，以与世俗处。</em></p>
+
+    <p>所以这不是隐士的清高。它说的是：眼光可以放到天地那么大，人还留在世俗里，而且不因此看不起谁。</p>
+  </section>
+
+  <section class="closing">
+    <span class="num">四</span>
+    <h2>四句连起来</h2>
+
+    <p>前两句讲限制。第三句讲解除限制。第四句讲解除之后怎么待人。</p>
+
+    <p>合成一句：知道自己的井有多小，就不把井口当成天；同时也不因为看见了海，就嘲笑还在井里的人。</p>
+
+    <p class="punch">前者是见识，后者是格局。</p>
+  </section>
+
+  <footer>
+    <p>篇目：《庄子·秋水》《庄子·逍遥游》《庄子·天下》</p>
+    <p><a href="https://laiyewfai.github.io/zhuangzi-survival/">laiyewfai.github.io/zhuangzi-survival</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
