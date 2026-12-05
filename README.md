@@ -1,11 +1,8 @@
-# 井口之外 · 庄子四句读
+# 庄子 · 生存智慧
 
-四句庄子，讲限制、解除限制，以及解除之后怎么待人。
+从庄子的逍遥智慧，到现代博弈论的生存哲学。双语单页：井蛙、夏虫、无己、天地、幸存者偏差、决策、生存、知止。
 
-- 井蛙不可以语于海者，拘于虚也；夏虫不可以语于冰者，笃于时也。
-- 至人无己，神人无功，圣人无名。
-- 独与天地精神往来，而不敖倪于万物。
+- 阅读：<https://laiyewfai.github.io/zhuangzi-survival/>
+- 同系列：[道德经人生年历](https://laiyewfai.github.io/tao-de-jing-almanac/)
 
-阅读：<https://laiyewfai.github.io/zhuangzi-survival/>
-
-单文件静态页面，无构建步骤。改动 `index.html` 后推送到 `main`，Pages 自动发布。
+单文件静态页面，无构建步骤，无外部依赖。改动 `index.html` 后推送到 `main`，Pages 自动发布。
